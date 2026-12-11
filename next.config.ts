@@ -63,9 +63,10 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
-        hostname: "gamzatech-bucket.s3.ap-northeast-2.amazonaws.com",
+        hostname: "objectstorage.ap-osaka-1.oraclecloud.com",
         port: "",
-        pathname: "/**",
+        // 우리 버킷만 허용한다(다른 OCI 버킷 이미지가 이 사이트의 이미지 최적화를 쓰지 못하게).
+        pathname: "/n/axgxgkaegive/b/gamza-bucket/o/**",
       },
     ],
   },
