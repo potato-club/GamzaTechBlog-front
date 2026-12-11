@@ -21,12 +21,6 @@ import { mapValues } from "../runtime";
 export interface PagedResponse {
   /**
    *
-   * @type {Array<object>}
-   * @memberof PagedResponse
-   */
-  content?: Array<object>;
-  /**
-   *
    * @type {number}
    * @memberof PagedResponse
    */
@@ -67,7 +61,6 @@ export function PagedResponseFromJSONTyped(json: any, ignoreDiscriminator: boole
     return json;
   }
   return {
-    content: json["content"] == null ? undefined : json["content"],
     page: json["page"] == null ? undefined : json["page"],
     size: json["size"] == null ? undefined : json["size"],
     totalElements: json["totalElements"] == null ? undefined : json["totalElements"],
@@ -88,7 +81,6 @@ export function PagedResponseToJSONTyped(
   }
 
   return {
-    content: value["content"],
     page: value["page"],
     size: value["size"],
     totalElements: value["totalElements"],
