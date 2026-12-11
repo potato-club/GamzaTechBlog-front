@@ -1,5 +1,8 @@
 # 🥔 감자 기술 블로그 (Gamza Tech Blog) - Frontend
 
+> [!IMPORTANT]
+> **이 저장소는 보관용입니다 (2026-12-11).** 프론트 코드는 커밋 기록째 [tnemnorivnelee/gamza-tech-blog](https://github.com/tnemnorivnelee/gamza-tech-blog)의 `apps/web`로 옮겼습니다. 운영 사이트(blog.gamza.xyz)도 그 저장소에서 배포합니다. 새 이슈와 PR은 그쪽에 올려 주세요. 옮긴 커밋 메시지의 `#175` 같은 번호는 이 저장소의 이슈·PR을 가리킵니다.
+
 <div align="center">
   <img src="docs/images/hero.png" alt="GamzaTechBlog" width="100%" />
 </div>
