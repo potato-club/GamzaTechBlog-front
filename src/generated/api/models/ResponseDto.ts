@@ -13,16 +13,8 @@
  */
 
 import { mapValues } from "../runtime";
-import type { ProjectListResponse } from "./ProjectListResponse";
-import {
-  ProjectListResponseFromJSON,
-  ProjectListResponseFromJSONTyped,
-  ProjectListResponseToJSON,
-  ProjectListResponseToJSONTyped,
-} from "./ProjectListResponse";
-
 /**
- * 공통 API 응답 래퍼
+ *
  * @export
  * @interface ResponseDto
  */
@@ -39,12 +31,6 @@ export interface ResponseDto {
    * @memberof ResponseDto
    */
   message?: string;
-  /**
-   *
-   * @type {ProjectListResponse}
-   * @memberof ResponseDto
-   */
-  data?: ProjectListResponse;
   /**
    *
    * @type {number}
@@ -71,7 +57,6 @@ export function ResponseDtoFromJSONTyped(json: any, ignoreDiscriminator: boolean
   return {
     status: json["status"] == null ? undefined : json["status"],
     message: json["message"] == null ? undefined : json["message"],
-    data: json["data"] == null ? undefined : ProjectListResponseFromJSON(json["data"]),
     timestamp: json["timestamp"] == null ? undefined : json["timestamp"],
   };
 }
@@ -91,7 +76,6 @@ export function ResponseDtoToJSONTyped(
   return {
     status: value["status"],
     message: value["message"],
-    data: ProjectListResponseToJSON(value["data"]),
     timestamp: value["timestamp"],
   };
 }
